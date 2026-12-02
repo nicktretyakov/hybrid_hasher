@@ -1,0 +1,156 @@
+    Updating crates.io index
+     Locking 144 packages to highest compatible versions
+      Adding base64 v0.22.1 (available: v0.23.1)
+      Adding generic-array v0.14.7 (available: v0.14.9)
+      Adding hmac v0.12.1 (available: v0.13.0)
+      Adding indicatif v0.17.11 (available: v0.18.6)
+      Adding rand v0.8.8 (available: v0.10.4)
+      Adding sha2 v0.10.9 (available: v0.11.3)
+      Adding twox-hash v1.6.3 (available: v2.1.5)
+ Downloading crates ...
+  Downloaded enum_primitive v0.1.1
+  Downloaded qutex v0.2.6
+  Downloaded num-traits v0.1.43
+  Downloaded nodrop v0.1.14
+  Downloaded globset v0.4.22
+  Downloaded ocl-core-vector v0.1.1
+  Downloaded cl-sys v0.4.3
+  Downloaded ocl-core v0.11.5
+  Downloaded futures v0.1.31
+  Downloaded ocl v0.19.7
+   Compiling libc v0.2.191
+   Compiling proc-macro2 v1.0.107
+   Compiling quote v1.0.47
+   Compiling unicode-ident v1.0.27
+   Compiling crossbeam-utils v0.8.23
+   Compiling cfg-if v1.0.5
+   Compiling autocfg v1.5.1
+   Compiling num-traits v0.2.19
+   Compiling crossbeam-epoch v0.9.21
+   Compiling version_check v0.9.5
+   Compiling memchr v2.8.3
+   Compiling crossbeam-deque v0.8.8
+   Compiling generic-array v0.14.7
+   Compiling syn v3.0.10
+   Compiling rustversion v1.0.23
+   Compiling zerocopy v0.8.66
+   Compiling typenum v1.20.1
+   Compiling serde_core v1.0.229
+   Compiling semver v1.0.28
+   Compiling rustc_version v0.4.1
+   Compiling getrandom v0.2.17
+   Compiling syn v2.0.119
+   Compiling cl-sys v0.4.3
+   Compiling find-msvc-tools v0.1.16
+   Compiling parking_lot_core v0.9.12
+   Compiling shlex v2.0.1
+   Compiling thiserror v1.0.69
+   Compiling utf8parse v0.2.2
+   Compiling anstyle-parse v1.0.0
+   Compiling cc v1.12.0
+   Compiling crypto-common v0.1.7
+   Compiling block-buffer v0.10.4
+   Compiling rand_core v0.6.4
+   Compiling constant_time_eq v0.6.2
+   Compiling ocl-core v0.11.5
+   Compiling thiserror-impl v1.0.69
+   Compiling num-traits v0.1.43
+   Compiling crossbeam-queue v0.3.14
+   Compiling crossbeam-channel v0.5.17
+   Compiling smallvec v1.16.6
+   Compiling anstyle v1.0.14
+   Compiling portable-atomic v1.15.0
+   Compiling ppv-lite86 v0.2.21
+   Compiling colorchoice v1.0.5
+   Compiling zmij v1.0.23
+   Compiling scopeguard v1.2.0
+   Compiling anstyle-query v1.1.5
+   Compiling rayon-core v1.13.0
+   Compiling subtle v2.6.1
+   Compiling is_terminal_polyfill v1.70.2
+   Compiling anstream v1.0.0
+   Compiling digest v0.10.7
+   Compiling rand_chacha v0.3.1
+   Compiling lock_api v0.4.14
+   Compiling crossbeam v0.8.5
+   Compiling enum_primitive v0.1.1
+   Compiling blake3 v1.8.9
+   Compiling ocl-core-vector v0.1.1
+   Compiling num-complex v0.4.6
+   Compiling errno v0.3.15
+   Compiling aho-corasick v1.1.5
+   Compiling unicode-width v0.2.3
+   Compiling itoa v1.0.19
+   Compiling futures v0.1.31
+   Compiling bitflags v1.3.2
+   Compiling strsim v0.11.1
+   Compiling regex-syntax v0.8.12
+   Compiling clap_lex v1.1.2
+   Compiling heck v0.5.0
+   Compiling once_cell v1.21.4
+   Compiling serde v1.0.229
+   Compiling serde_json v1.0.154
+   Compiling console v0.15.11
+   Compiling regex-automata v0.4.19
+   Compiling clap_derive v4.6.9
+   Compiling clap_builder v4.6.10
+   Compiling qutex v0.2.6
+   Compiling signal-hook-registry v1.4.8
+   Compiling parking_lot v0.12.5
+   Compiling rand v0.8.8
+   Compiling tokio-macros v2.7.2
+   Compiling serde_derive v1.0.229
+   Compiling socket2 v0.6.5
+   Compiling mio v1.2.5
+   Compiling bstr v1.14.0
+   Compiling csv-core v0.1.13
+   Compiling same-file v1.0.6
+   Compiling pin-project-lite v0.2.18
+   Compiling either v1.19.0
+   Compiling ryu v1.0.23
+   Compiling arrayvec v0.7.9
+   Compiling cpufeatures v0.2.17
+   Compiling nodrop v0.1.14
+   Compiling static_assertions v1.1.0
+   Compiling bytes v1.12.2
+   Compiling cpufeatures v0.3.1
+   Compiling log v0.4.35
+   Compiling number_prefix v0.4.0
+   Compiling globset v0.4.22
+   Compiling indicatif v0.17.11
+   Compiling tokio v1.54.1
+   Compiling twox-hash v1.6.3
+   Compiling ocl v0.19.7
+   Compiling sha2 v0.10.9
+   Compiling rayon v1.12.0
+   Compiling csv v1.4.0
+   Compiling walkdir v2.5.1
+   Compiling clap v4.6.10
+   Compiling hmac v0.12.1
+   Compiling hex v0.4.3
+   Compiling base64 v0.22.1
+   Compiling fnv v1.0.7
+   Compiling zeroize v1.9.2
+   Compiling hybrid_hasher_cli v0.8.0 (/mnt/samsung/RUST/hybrid_hasher_cli)
+warning: unused import: `Duration`
+  --> src/main.rs:18:17
+   |
+18 | use std::time::{Duration, Instant};
+   |                 ^^^^^^^^
+   |
+   = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: `hybrid_hasher_cli` (bin "hybrid_hasher_cli") generated 1 warning (run `cargo fix --bin "hybrid_hasher_cli" -p hybrid_hasher_cli` to apply 1 suggestion)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 38.51s
+     Running `target/debug/hybrid_hasher_cli`
+[ВНИМАНИЕ] Секретный ключ не задан (--key-file / --key-env). Используется встроенный тестовый ключ.
+
+thread 'tokio-rt-worker' (25428) panicked at /home/n/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ocl-0.19.7/src/standard/platform.rs:182:55:
+Platform::default(): ApiWrapper(GetPlatformIdsPlatformListUnavailable(10))
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+thread 'tokio-rt-worker' (25427) panicked at /home/n/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ocl-0.19.7/src/standard/platform.rs:182:55:
+Platform::default(): ApiWrapper(GetPlatformIdsPlatformListUnavailable(10))
+
+thread 'tokio-rt-worker' (25425) panicked at /home/n/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ocl-0.19.7/src/standard/platform.rs:182:55:
+Platform::default(): ApiWrapper(GetPlatformIdsPlatformListUnavailable(10))

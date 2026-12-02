@@ -1,0 +1,37 @@
+[package]
+name = "hybrid_hasher_cli"
+version = "0.8.0"
+edition = "2021"
+description = "Высокоскоростной многопоточный и GPU-ускоренный CLI-хешер с криптографической подписью отчётов"
+
+[dependencies]
+# Асинхронность и многопоточность
+tokio = { version = "1.40", features = ["full"] }
+rayon = "1.10"
+
+# Алгоритмы хеширования, HMAC, CSPRNG и затирание секретов в памяти
+sha2 = "0.10"
+hmac = "0.12"
+blake3 = "1.5"
+twox-hash = "1.6"
+fnv = "1.0"
+rand = "0.8"
+zeroize = "1.8"
+
+# Кодирование вывода
+hex = "0.4"
+base64 = "0.22"
+
+# GPU-ускорение (OpenCL)
+ocl = "0.19"
+
+# CLI, обход директорий, фильтрация и прогресс-бар
+clap = { version = "4.5", features = ["derive"] }
+walkdir = "2.5"
+globset = "0.4"
+indicatif = "0.17"
+
+# Сериализация в JSON и CSV
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+csv = "1.3"
